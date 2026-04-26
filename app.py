@@ -40,7 +40,7 @@ h1, h2, h3 {
 st.set_page_config(page_title="NeuralRetail Dashboard", layout="wide")
 
 st.title("📊 NeuralRetail Dashboard")
-st.markdown("## AI-Powered Sales & Customer Intelligence")
+st.markdown("## AI-Powered Sales & Customer Intelligence Platform")
 
 st.write("""
 ### Welcome!
